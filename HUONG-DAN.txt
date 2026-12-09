@@ -1,0 +1,14 @@
+BÀI GIẢNG TƯƠNG TÁC · Toán 8 · Luyện tập chung · Tam giác đồng dạng · Thầy Hải
+
+1. Giải nén toàn bộ file nén (chuột phải → Extract All), KHÔNG mở trực tiếp bên trong file nén.
+2. Bấm đúp bai-giang.html (nên dùng Microsoft Edge hoặc Chrome).
+3. Bấm "Bắt đầu" để thầy cô tự điều khiển từng slide, hoặc "▶ Tự chạy cả bài" để bài giảng tự chạy từ đầu đến cuối:
+   giảng xong mỗi slide thì tự sang slide sau; ở slide câu hỏi/trò chơi sẽ đếm ngược cho học sinh làm bài
+   (các em vẫn bấm, chọn, gõ đáp án bình thường — có thao tác thì chờ thêm, làm đúng thì chuyển sớm).
+   Bấm ô đếm ngược ở góc trên để giữ slide lâu hơn; nút "Tự chạy" ở thanh dưới (phím P) để bật/tắt bất cứ lúc nào.
+
+Phím tắt:  → / Space: slide sau   ← : slide trước   G: gọi học sinh   L: nghe giảng   P: tự chạy
+           B: bút vẽ   C: xóa nét   N: ghi chú giáo viên   F: toàn màn hình
+
+Không có tiếng: kiểm tra "Giọng đọc: bật" ở thanh dưới, tab trình duyệt không bị tắt tiếng,
+và thư mục am-thanh nằm cạnh file bai-giang.html.
